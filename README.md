@@ -4,7 +4,7 @@
 
 This repository contains an educational study guide about the Open Systems Interconnection (OSI) Model.
 
-It explains the seven layers of the OSI Model, their functions, protocols, and importance in computer networking.
+It explains the sevenn layers of the OSI Model, their functions, protocols, and importance in computer networking.
 
 📚 Topics Covered
 
